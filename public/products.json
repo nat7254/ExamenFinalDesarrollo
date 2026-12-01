@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "title": "Camiseta Essential",
+    "price": 24,
+    "category": {
+      "name": "Ropa"
+    },
+    "description": "Camiseta de algodón de corte relajado, ideal para uso diario.",
+    "images": [
+      "images/tee.svg"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Hoodie Studio",
+    "price": 49,
+    "category": {
+      "name": "Ropa"
+    },
+    "description": "Sudadera de estilo urbano con capucha y bolsillo frontal.",
+    "images": [
+      "images/hoodie.svg"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Audífonos Wave",
+    "price": 79,
+    "category": {
+      "name": "Tecnología"
+    },
+    "description": "Audífonos inalámbricos de diadema con almohadillas suaves.",
+    "images": [
+      "images/headphones.svg"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Tenis Motion",
+    "price": 65,
+    "category": {
+      "name": "Calzado"
+    },
+    "description": "Calzado casual con suela ligera y diseño contemporáneo.",
+    "images": [
+      "images/shoe.svg"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Mochila Urban",
+    "price": 42,
+    "category": {
+      "name": "Accesorios"
+    },
+    "description": "Mochila compacta con compartimento para portátil y bolsillos.",
+    "images": [
+      "images/bag.svg"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Reloj Form",
+    "price": 58,
+    "category": {
+      "name": "Accesorios"
+    },
+    "description": "Reloj analógico de estilo minimalista y correa cómoda.",
+    "images": [
+      "images/watch.svg"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Lámpara Alba",
+    "price": 39,
+    "category": {
+      "name": "Hogar"
+    },
+    "description": "Lámpara de mesa con silueta moderna y luz ambiental.",
+    "images": [
+      "images/lamp.svg"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Teclado Grid",
+    "price": 85,
+    "category": {
+      "name": "Tecnología"
+    },
+    "description": "Teclado compacto de perfil bajo para escritorio.",
+    "images": [
+      "images/keyboard.svg"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Gorra Core",
+    "price": 18,
+    "category": {
+      "name": "Accesorios"
+    },
+    "description": "Gorra ajustable de seis paneles para uso cotidiano.",
+    "images": [
+      "images/cap.svg"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Pantalón Cargo",
+    "price": 55,
+    "category": {
+      "name": "Ropa"
+    },
+    "description": "Pantalón de corte amplio con bolsillos laterales.",
+    "images": [
+      "images/pants.svg"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Silla Loop",
+    "price": 120,
+    "category": {
+      "name": "Hogar"
+    },
+    "description": "Silla de diseño sencillo con respaldo curvo.",
+    "images": [
+      "images/chair.svg"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Zapatillas Mono",
+    "price": 72,
+    "category": {
+      "name": "Calzado"
+    },
+    "description": "Zapatillas urbanas de acabado monocromático.",
+    "images": [
+      "images/shoe2.svg"
+    ]
+  }
+]
