@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Nexo — Catálogo interactivo de productos
 
 Proyecto académico de Desarrollo de Aplicaciones Web y Sistemas Operativos. Tema 2: catálogo interactivo de productos. React + Vite + Axios. La aplicación no realiza compras ni procesa pagos.
@@ -108,6 +108,6 @@ Incluye código fuente, README, enlace real de repositorio, enlace real de despl
 ## Estado de verificación
 
 La lógica pura se comprueba con `npm test`. La instalación, compilación y prueba visual completa requieren acceso al registro npm y un navegador; verifica esos pasos en tu equipo antes de entregar.
-=======
+
 # ExamenFinalDesarrollo
->>>>>>> 80e2daee684b81769540ec2f0a8e98be5540f053
+
